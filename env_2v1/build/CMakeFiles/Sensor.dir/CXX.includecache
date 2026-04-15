@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/missile_radar.cpp
+missile_radar.h
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/missile_radar.h
+
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/missile_radar.h
+radar.h
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/radar.h
+
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/radar.cpp
+radar.h
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/radar.h
+../Tools/tool_function.h
+/home/admin123/users/lc/HARL/env_2v1/src/Tools/tool_function.h
+iostream
+-
+
+/home/admin123/users/lc/HARL/env_2v1/src/Sensor/radar.h
+
+/home/admin123/users/lc/HARL/env_2v1/src/Tools/tool_function.h
+math.h
+-
+

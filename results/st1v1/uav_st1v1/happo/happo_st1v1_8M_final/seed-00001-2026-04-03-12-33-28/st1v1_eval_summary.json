@@ -1,0 +1,21 @@
+{
+  "algo": "happo",
+  "env": "st1v1",
+  "model_dir": "/home/daji/Luojiayu/HARL-1/results/st1v1/uav_st1v1/happo/happo_st1v1_8M_final/seed-00001-2026-04-03-12-33-28/models",
+  "config_path": "/home/daji/Luojiayu/HARL-1/results/st1v1/uav_st1v1/happo/happo_st1v1_8M_final/seed-00001-2026-04-03-12-33-28/config.json",
+  "eval_episodes": 5,
+  "n_eval_rollout_threads": 1,
+  "seed": 1,
+  "red_win_rate": 1.0,
+  "blue_win_rate": 0.0,
+  "timeout_rate": 0.0,
+  "avg_episode_return": 48.910000000000004,
+  "counts": {
+    "red_win": 5,
+    "blue_win": 0,
+    "timeout": 0,
+    "draw": 0,
+    "unknown": 0
+  },
+  "generated_at": "2026-04-04 17:03:41"
+}

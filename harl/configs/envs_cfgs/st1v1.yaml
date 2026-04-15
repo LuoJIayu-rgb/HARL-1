@@ -1,0 +1,13 @@
+# HARL env config for state-transition backend in 1v1 mode.
+scenario: "uav_st1v1"
+continuous_actions: True
+
+render_mode: null
+episode_limit: 500
+action_repeat: 20
+record_file: False
+record_dir: "refine_record/st1v1"
+record_prefix: "st1v1"
+print_episode_result: False
+backend_print_missile_log: False
+reward_scale: 1.0

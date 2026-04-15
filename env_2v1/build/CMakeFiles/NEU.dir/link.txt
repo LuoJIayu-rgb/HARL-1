@@ -1,0 +1,2 @@
+/usr/bin/ar qc libNEU.a  CMakeFiles/NEU.dir/src/NEU/Control.cpp.o CMakeFiles/NEU.dir/src/NEU/RedDecision.cpp.o CMakeFiles/NEU.dir/src/NEU/RedPlaneGetData.cpp.o CMakeFiles/NEU.dir/src/NEU/uavsInterface.cpp.o
+/usr/bin/ranlib libNEU.a

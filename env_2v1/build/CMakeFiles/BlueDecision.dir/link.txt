@@ -1,0 +1,2 @@
+/usr/bin/ar qc libBlueDecision.a  CMakeFiles/BlueDecision.dir/src/BlueDecision/BlueDecision.cpp.o CMakeFiles/BlueDecision.dir/src/BlueDecision/blueInterface.cpp.o
+/usr/bin/ranlib libBlueDecision.a

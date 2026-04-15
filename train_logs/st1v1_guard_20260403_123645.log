@@ -1,0 +1,8 @@
+[GUARD][2026-04-03 12:36:45] guard started: interval=60s default_threads=4 fallback_threads=2 current_threads=4
+[GUARD][2026-04-03 21:10:48] restart begin: reason=stopped threads=4 timeout=300s
+TRAIN_PID=4167801
+TRAIN_LOG=train_logs/happo_st1v1_8M_final_20260403_211049.log
+HARL_SUBPROC_RECV_TIMEOUT_S=300
+HARL_N_ROLLOUT_THREADS=4
+NEXT: ./scripts/check_st1v1_8m_liveness.sh
+[GUARD][2026-04-03 21:10:49] restart done

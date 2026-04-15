@@ -17,6 +17,12 @@ def get_defaults_yaml_args(algo, env):
     """
     base_path = os.path.split(os.path.dirname(os.path.abspath(__file__)))[0]
     algo_cfg_path = os.path.join(base_path, "configs", "algos_cfgs", f"{algo}.yaml")
+    # Prefer env-specific algo config when present, e.g. happo_st1v1.yaml.
+    algo_env_cfg_path = os.path.join(
+        base_path, "configs", "algos_cfgs", f"{algo}_{env}.yaml"
+    )
+    if os.path.exists(algo_env_cfg_path):
+        algo_cfg_path = algo_env_cfg_path
     env_cfg_path = os.path.join(base_path, "configs", "envs_cfgs", f"{env}.yaml")
 
     with open(algo_cfg_path, "r", encoding="utf-8") as file:
@@ -47,6 +53,7 @@ def update_args(unparsed_dict, *args):
 
 def get_task_name(env, env_args):
     """Get task name."""
+    task = ""
     if env == "smac":
         task = env_args["map_name"]
     elif env == "smacv2":
@@ -66,6 +73,15 @@ def get_task_name(env, env_args):
         task = env_args["task"]
     elif env == "lag":
         task = f"{env_args['scenario']}-{env_args['task']}"
+    # ++++++++ 添加以下代码 ++++++++
+    elif env == "uav":
+        task = env_args["scenario"]
+    elif env == "st1v1":
+        task = env_args["scenario"]
+    elif env == "st2v1":
+        task = env_args["scenario"]
+    else:
+        raise NotImplementedError(f"Unsupported env for task name: {env}")
     return task
 
 

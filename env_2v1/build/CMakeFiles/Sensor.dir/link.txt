@@ -1,0 +1,2 @@
+/usr/bin/ar qc libSensor.a  CMakeFiles/Sensor.dir/src/Sensor/missile_radar.cpp.o CMakeFiles/Sensor.dir/src/Sensor/radar.cpp.o
+/usr/bin/ranlib libSensor.a

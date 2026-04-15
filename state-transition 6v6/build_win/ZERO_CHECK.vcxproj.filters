@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\HARL-1\state-transition 6v6\build_win\CMakeFiles\ae8df165b63b96545b724baa7f5e1305\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4FBD6A3E-BEF2-3099-9C87-2D6FDC430655}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libCombatSimulation.a  CMakeFiles/CombatSimulation.dir/src/CombatSimulation/UnitDefine.cpp.o
+/usr/bin/ranlib libCombatSimulation.a

@@ -1,0 +1,142 @@
+choose to use gpu...
+share_observation_space:  [Box(-inf, inf, (25,), float32)]
+observation_space:  [Box(-inf, inf, (18,), float32)]
+action_space:  [Box(-1.0, 1.0, (3,), float32)]
+start running
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 5/5000 episodes, total num timesteps 8000/8000000, FPS 1533.
+Average step reward is 0.20215000212192535.
+Some episodes done, average episode reward is 37.47545454545448.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 10/5000 episodes, total num timesteps 16000/8000000, FPS 1626.
+Average step reward is 0.20829376578330994.
+Some episodes done, average episode reward is 39.6115151515151.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 15/5000 episodes, total num timesteps 24000/8000000, FPS 1675.
+Average step reward is 0.2453937530517578.
+Some episodes done, average episode reward is 36.559534883720886.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 20/5000 episodes, total num timesteps 32000/8000000, FPS 1713.
+Average step reward is 0.20170626044273376.
+Some episodes done, average episode reward is 35.80599999999993.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 25/5000 episodes, total num timesteps 40000/8000000, FPS 1733.
+Average step reward is 0.2480124980211258.
+Some episodes done, average episode reward is 39.514047619047545.
+
+Evaluation average episode reward is 53.67759999999999.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 30/5000 episodes, total num timesteps 48000/8000000, FPS 1369.
+Average step reward is 0.2553750276565552.
+Some episodes done, average episode reward is 35.77199999999993.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 35/5000 episodes, total num timesteps 56000/8000000, FPS 1424.
+Average step reward is 0.17466877400875092.
+Some episodes done, average episode reward is 35.0365853658536.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 40/5000 episodes, total num timesteps 64000/8000000, FPS 1464.
+Average step reward is 0.2298624962568283.
+Some episodes done, average episode reward is 39.812727272727194.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 45/5000 episodes, total num timesteps 72000/8000000, FPS 1494.
+Average step reward is 0.23494373261928558.
+Some episodes done, average episode reward is 41.56361111111103.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 50/5000 episodes, total num timesteps 80000/8000000, FPS 1523.
+Average step reward is 0.26512500643730164.
+Some episodes done, average episode reward is 40.90644444444438.
+
+Evaluation average episode reward is 42.3852.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 55/5000 episodes, total num timesteps 88000/8000000, FPS 1374.
+Average step reward is 0.06840624660253525.
+Some episodes done, average episode reward is 40.56222222222208.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 60/5000 episodes, total num timesteps 96000/8000000, FPS 1403.
+Average step reward is 0.254806250333786.
+Some episodes done, average episode reward is 38.783191489361606.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 65/5000 episodes, total num timesteps 104000/8000000, FPS 1427.
+Average step reward is 0.2350500077009201.
+Some episodes done, average episode reward is 40.76047619047612.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 70/5000 episodes, total num timesteps 112000/8000000, FPS 1448.
+Average step reward is 0.28981876373291016.
+Some episodes done, average episode reward is 38.777708333333244.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 75/5000 episodes, total num timesteps 120000/8000000, FPS 1467.
+Average step reward is 0.2651062309741974.
+Some episodes done, average episode reward is 36.74654545454539.
+
+Evaluation average episode reward is 45.3962.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 80/5000 episodes, total num timesteps 128000/8000000, FPS 1374.
+Average step reward is 0.2602437734603882.
+Some episodes done, average episode reward is 38.14604651162785.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 85/5000 episodes, total num timesteps 136000/8000000, FPS 1394.
+Average step reward is 0.2419625073671341.
+Some episodes done, average episode reward is 38.161707317073116.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 90/5000 episodes, total num timesteps 144000/8000000, FPS 1412.
+Average step reward is 0.31209373474121094.
+Some episodes done, average episode reward is 39.23756097560968.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 95/5000 episodes, total num timesteps 152000/8000000, FPS 1429.
+Average step reward is 0.2626875042915344.
+Some episodes done, average episode reward is 34.9679629629629.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 100/5000 episodes, total num timesteps 160000/8000000, FPS 1443.
+Average step reward is 0.285343736410141.
+Some episodes done, average episode reward is 42.44324999999998.
+
+Evaluation average episode reward is 44.19659999999999.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 105/5000 episodes, total num timesteps 168000/8000000, FPS 1382.
+Average step reward is 0.16843123733997345.
+Some episodes done, average episode reward is 37.828620689655075.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 110/5000 episodes, total num timesteps 176000/8000000, FPS 1396.
+Average step reward is 0.2242875099182129.
+Some episodes done, average episode reward is 39.853404255319084.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 115/5000 episodes, total num timesteps 184000/8000000, FPS 1409.
+Average step reward is 0.173349991440773.
+Some episodes done, average episode reward is 51.49333333333325.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 120/5000 episodes, total num timesteps 192000/8000000, FPS 1421.
+Average step reward is 0.13264374434947968.
+Some episodes done, average episode reward is 44.82378378378372.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 125/5000 episodes, total num timesteps 200000/8000000, FPS 1435.
+Average step reward is 0.18133124709129333.
+Some episodes done, average episode reward is 41.025681818181745.
+
+Evaluation average episode reward is 44.280199999999994.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 130/5000 episodes, total num timesteps 208000/8000000, FPS 1380.
+Average step reward is 0.27044376730918884.
+Some episodes done, average episode reward is 45.33076923076918.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 135/5000 episodes, total num timesteps 216000/8000000, FPS 1392.
+Average step reward is 0.31545624136924744.
+Some episodes done, average episode reward is 42.92312499999998.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 140/5000 episodes, total num timesteps 224000/8000000, FPS 1403.
+Average step reward is 0.2693937420845032.
+Some episodes done, average episode reward is 43.79595744680843.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 145/5000 episodes, total num timesteps 232000/8000000, FPS 1414.
+Average step reward is 0.3082125186920166.
+Some episodes done, average episode reward is 38.402280701754314.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 150/5000 episodes, total num timesteps 240000/8000000, FPS 1424.
+Average step reward is 0.06119374930858612.
+Some episodes done, average episode reward is 38.451999999999934.
+
+Evaluation average episode reward is 45.142199999999995.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 155/5000 episodes, total num timesteps 248000/8000000, FPS 1378.
+Average step reward is 0.26475000381469727.
+Some episodes done, average episode reward is 36.585294117646995.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_8M_final updates 160/5000 episodes, total num timesteps 256000/8000000, FPS 1388.

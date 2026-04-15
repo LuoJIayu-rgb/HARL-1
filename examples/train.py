@@ -1,6 +1,14 @@
 """Train an algorithm."""
 import argparse
 import json
+import os
+import sys
+
+_THIS_DIR = os.path.dirname(os.path.abspath(__file__))
+_REPO_ROOT = os.path.dirname(_THIS_DIR)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
 from harl.utils.configs_tools import get_defaults_yaml_args, update_args
 
 
@@ -40,8 +48,11 @@ def main():
             "dexhands",
             "smacv2",
             "lag",
+            "uav",
+            "st1v1",
+            "st2v1",
         ],
-        help="Environment name. Choose from: smac, mamujoco, pettingzoo_mpe, gym, football, dexhands, smacv2, lag.",
+        help="Environment name. Choose from: smac, mamujoco, pettingzoo_mpe, gym, football, dexhands, smacv2, lag, uav, st1v1, st2v1.",
     )
     parser.add_argument(
         "--exp_name", type=str, default="installtest", help="Experiment name."

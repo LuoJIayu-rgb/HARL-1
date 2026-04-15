@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\demo\AirCombat_demo_st2v1_fp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\chuan_pid\chuan_gen_zhong.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\chuan_pid\chuan_pid.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\CombatSimulation\ExtendConstants.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\CombatSimulation\UnitDefine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Control\flyPID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\FlyTac\aircraft.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\FlyTac\missile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Sensor\missile_radar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Sensor\radar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\TacView\TacViewDefine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\TacView\TacViewFile_T.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\TacView\TacViewOutput.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\TacView\TacViewServer_T.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\BlueCommander.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\coordinate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\RedCommander.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\extern.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\interface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\joystick_gamepad.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\sea_skimming.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\tool_function.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\WaypointControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\ZHANSHU.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\HARL-1\state-transition 6v6\Source\Tools\JoySticks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\HARL-1\state-transition 6v6\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{EA270CF7-34B9-3DCE-9876-C29B4328750A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

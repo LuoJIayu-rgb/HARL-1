@@ -1,0 +1,2 @@
+/usr/bin/ar qc libFlyTac.a  CMakeFiles/FlyTac.dir/src/FlyTac/aircraft.cpp.o CMakeFiles/FlyTac.dir/src/FlyTac/missile.cpp.o
+/usr/bin/ranlib libFlyTac.a

@@ -55,6 +55,14 @@ class PettingZooMPEEnv:
         s_obs = self.repeat(self.env.state())
         total_reward = sum([rew[agent] for agent in self.agents])
         rewards = [[total_reward]] * self.n_agents
+        
+        # 打印调试信息
+        print(f"\n[DEBUG MPE] Step Return:")
+        print(f"  Obs shape: {[o.shape for o in self.unwrap(obs)]}")
+        print(f"  Share Obs shape: {[s.shape for s in s_obs]}")
+        print(f"  Rewards: {rewards}")
+        print(f"  Dones: {self.unwrap(dones)}")
+        
         return (
             self.unwrap(obs),
             s_obs,

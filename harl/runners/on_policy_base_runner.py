@@ -175,6 +175,10 @@ class OnPolicyBaseRunner:
             return
         print("start running")
         self.warmup()
+        consecutive_train_env_failures = 0
+        max_consecutive_failures = int(
+            self.algo_args["train"].get("max_consecutive_env_failures", 3)
+        )
 
         episodes = (
             int(self.algo_args["train"]["num_env_steps"])
@@ -200,6 +204,7 @@ class OnPolicyBaseRunner:
             )  # logger callback at the beginning of each episode
 
             self.prep_rollout()  # change to eval mode
+            episode_failed = False
             for step in range(self.algo_args["train"]["episode_length"]):
                 # Sample actions from actors and values from critics
                 (
@@ -210,20 +215,42 @@ class OnPolicyBaseRunner:
                     rnn_states_critic,
                 ) = self.collect(step)
                 # actions: (n_threads, n_agents, action_dim)
-                (
-                    obs,
-                    share_obs,
-                    rewards,
-                    dones,
-                    infos,
-                    available_actions,
-                ) = self.envs.step(actions)
-                # obs: (n_threads, n_agents, obs_dim)
-                # share_obs: (n_threads, n_agents, share_obs_dim)
-                # rewards: (n_threads, n_agents, 1)
-                # dones: (n_threads, n_agents)
-                # infos: (n_threads)
-                # available_actions: (n_threads, ) of None or (n_threads, n_agents, action_number)
+                try:
+                    (
+                        obs,
+                        share_obs,
+                        rewards,
+                        dones,
+                        infos,
+                        available_actions,
+                    ) = self.envs.step(actions)
+                    # obs: (n_threads, n_agents, obs_dim)
+                    # share_obs: (n_threads, n_agents, share_obs_dim)
+                    # rewards: (n_threads, n_agents, 1)
+                    # dones: (n_threads, n_agents)
+                    # infos: (n_threads)
+                    # available_actions: (n_threads, ) of None or (n_threads, n_agents, action_number)
+                except Exception as exc:
+                    episode_failed = True
+                    consecutive_train_env_failures += 1
+                    print(
+                        f"[WARN] Train env step failed at episode {episode}, step {step}: {exc}"
+                    )
+                    if consecutive_train_env_failures > max_consecutive_failures:
+                        raise RuntimeError(
+                            "Exceeded max_consecutive_env_failures while stepping train env; "
+                            f"last_error={exc}"
+                        ) from exc
+                    self._recreate_train_envs()
+                    self._reset_buffers_after_env_failure()
+                    self.warmup()
+                    print(
+                        f"[WARN] Recovered train env failure "
+                        f"({consecutive_train_env_failures}/{max_consecutive_failures}); "
+                        f"skipping update for episode {episode}."
+                    )
+                    break
+
                 data = (
                     obs,
                     share_obs,
@@ -241,6 +268,11 @@ class OnPolicyBaseRunner:
                 self.logger.per_step(data)  # logger callback at each step
 
                 self.insert(data)  # insert data into buffer
+
+            if episode_failed:
+                continue
+
+            consecutive_train_env_failures = 0
 
             # compute return and update network
             self.compute()
@@ -261,7 +293,14 @@ class OnPolicyBaseRunner:
             if episode % self.algo_args["train"]["eval_interval"] == 0:
                 if self.algo_args["eval"]["use_eval"]:
                     self.prep_rollout()
-                    self.eval()
+                    try:
+                        self.eval()
+                    except Exception as exc:
+                        print(
+                            f"[WARN] Evaluation failed at episode {episode}: {exc}. "
+                            "Recreating eval env and continuing training."
+                        )
+                        self._recreate_eval_envs()
                 self.save()
 
             self.after_update()
@@ -281,6 +320,56 @@ class OnPolicyBaseRunner:
             self.critic_buffer.share_obs[0] = share_obs[:, 0].copy()
         elif self.state_type == "FP":
             self.critic_buffer.share_obs[0] = share_obs.copy()
+
+    def _recreate_eval_envs(self):
+        """Rebuild eval envs after eval-time worker failures to avoid permanent hangs."""
+        if self.eval_envs is None:
+            return
+        try:
+            self.eval_envs.close()
+        except Exception as exc:
+            print(f"[WARN] Failed to close eval env cleanly: {exc}")
+
+        self.eval_envs = make_eval_env(
+            self.args["env"],
+            self.algo_args["seed"]["seed"],
+            self.algo_args["eval"]["n_eval_rollout_threads"],
+            self.env_args,
+        )
+
+    def _recreate_train_envs(self):
+        """Rebuild train envs after train-time worker failures."""
+        try:
+            self.envs.close()
+        except Exception as exc:
+            print(f"[WARN] Failed to close train env cleanly: {exc}")
+
+        self.envs = make_train_env(
+            self.args["env"],
+            self.algo_args["seed"]["seed"],
+            self.algo_args["train"]["n_rollout_threads"],
+            self.env_args,
+        )
+
+    def _reset_buffers_after_env_failure(self):
+        """Reset on-policy buffers so warmup can safely restart from step 0."""
+        for agent_id in range(self.num_agents):
+            self.actor_buffer[agent_id].step = 0
+            self.actor_buffer[agent_id].rnn_states.fill(0.0)
+            self.actor_buffer[agent_id].actions.fill(0.0)
+            self.actor_buffer[agent_id].action_log_probs.fill(0.0)
+            self.actor_buffer[agent_id].masks.fill(1.0)
+            self.actor_buffer[agent_id].active_masks.fill(1.0)
+            if self.actor_buffer[agent_id].available_actions is not None:
+                self.actor_buffer[agent_id].available_actions.fill(1.0)
+
+        self.critic_buffer.step = 0
+        self.critic_buffer.rnn_states_critic.fill(0.0)
+        self.critic_buffer.value_preds.fill(0.0)
+        self.critic_buffer.returns.fill(0.0)
+        self.critic_buffer.rewards.fill(0.0)
+        self.critic_buffer.masks.fill(1.0)
+        self.critic_buffer.bad_masks.fill(1.0)
 
     @torch.no_grad()
     def collect(self, step):
@@ -501,6 +590,15 @@ class OnPolicyBaseRunner:
         """Evaluate the model."""
         self.logger.eval_init()  # logger callback at the beginning of evaluation
         eval_episode = 0
+        max_eval_steps = int(
+            self.algo_args["eval"].get(
+                "max_eval_steps",
+                self.algo_args["train"]["episode_length"]
+                * max(1, self.algo_args["eval"]["eval_episodes"])
+                * 4,
+            )
+        )
+        eval_step_count = 0
 
         eval_obs, eval_share_obs, eval_available_actions = self.eval_envs.reset()
 
@@ -543,6 +641,7 @@ class OnPolicyBaseRunner:
                 eval_infos,
                 eval_available_actions,
             ) = self.eval_envs.step(eval_actions)
+            eval_step_count += 1
             eval_data = (
                 eval_obs,
                 eval_share_obs,
@@ -589,6 +688,12 @@ class OnPolicyBaseRunner:
                     eval_episode
                 )  # logger callback at the end of evaluation
                 break
+
+            if eval_step_count >= max_eval_steps:
+                raise TimeoutError(
+                    f"Eval exceeded max_eval_steps={max_eval_steps} "
+                    f"without finishing {self.algo_args['eval']['eval_episodes']} episodes"
+                )
 
     @torch.no_grad()
     def render(self):

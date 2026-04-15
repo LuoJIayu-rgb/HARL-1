@@ -1,0 +1,13 @@
+# harl/configs/envs_cfgs/uav.yaml
+
+# 场景名称，对应您环境中的 scenario 参数
+scenario: "uav_combat_v1"
+
+# 是否使用连续动作空间 (根据您的环境实际情况设置)
+# 您的环境已修改为连续动作空间，所以这里设为 True
+continuous_actions: True
+
+# 其他自定义参数
+render_mode: null
+record_states: False
+print_episode_result: False

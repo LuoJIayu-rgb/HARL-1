@@ -1,0 +1,555 @@
+choose to use gpu...
+share_observation_space:  [Box(-inf, inf, (25,), float32)]
+observation_space:  [Box(-inf, inf, (18,), float32)]
+action_space:  [Box(-1.0, 1.0, (3,), float32)]
+start running
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 5/625 episodes, total num timesteps 8000/1000000, FPS 1537.
+Average step reward is -0.003050002967938781.
+Some episodes done, average episode reward is 0.5469387755102009.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 10/625 episodes, total num timesteps 16000/1000000, FPS 1641.
+Average step reward is -0.040500011295080185.
+Some episodes done, average episode reward is -3.8960606060606127.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 15/625 episodes, total num timesteps 24000/1000000, FPS 1667.
+Average step reward is 0.020237494260072708.
+Some episodes done, average episode reward is -3.597258064516134.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 20/625 episodes, total num timesteps 32000/1000000, FPS 1696.
+Average step reward is -0.0882125273346901.
+Some episodes done, average episode reward is -2.208676470588247.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 25/625 episodes, total num timesteps 40000/1000000, FPS 1709.
+Average step reward is 0.10935000330209732.
+Some episodes done, average episode reward is 2.307457627118635.
+
+Evaluation average episode reward is 13.945999999999994.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 30/625 episodes, total num timesteps 48000/1000000, FPS 1630.
+Average step reward is -0.08499376475811005.
+Some episodes done, average episode reward is -3.5714130434782727.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 35/625 episodes, total num timesteps 56000/1000000, FPS 1654.
+Average step reward is 0.15611250698566437.
+Some episodes done, average episode reward is 11.383111111111088.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 40/625 episodes, total num timesteps 64000/1000000, FPS 1671.
+Average step reward is 0.1304437518119812.
+Some episodes done, average episode reward is 10.641063829787194.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 45/625 episodes, total num timesteps 72000/1000000, FPS 1690.
+Average step reward is 0.09186874330043793.
+Some episodes done, average episode reward is -0.5988461538461755.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 50/625 episodes, total num timesteps 80000/1000000, FPS 1725.
+Average step reward is 0.11780000478029251.
+Some episodes done, average episode reward is 10.726981132075435.
+
+Evaluation average episode reward is 22.116000000000003.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 55/625 episodes, total num timesteps 88000/1000000, FPS 1633.
+Average step reward is -0.0943312719464302.
+Some episodes done, average episode reward is 1.424117647058795.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 60/625 episodes, total num timesteps 96000/1000000, FPS 1642.
+Average step reward is -0.07936251908540726.
+Some episodes done, average episode reward is -6.022772277227723.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 65/625 episodes, total num timesteps 104000/1000000, FPS 1650.
+Average step reward is 0.008749980479478836.
+Some episodes done, average episode reward is 6.880599999999948.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 70/625 episodes, total num timesteps 112000/1000000, FPS 1657.
+Average step reward is 0.13112500309944153.
+Some episodes done, average episode reward is -5.180000000000002.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 75/625 episodes, total num timesteps 120000/1000000, FPS 1663.
+Average step reward is -0.07827502489089966.
+Some episodes done, average episode reward is 7.995818181818125.
+
+Evaluation average episode reward is 14.512.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 80/625 episodes, total num timesteps 128000/1000000, FPS 1620.
+Average step reward is 0.17977501451969147.
+Some episodes done, average episode reward is -5.205714285714286.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 85/625 episodes, total num timesteps 136000/1000000, FPS 1626.
+Average step reward is 0.1470624953508377.
+Some episodes done, average episode reward is 5.473666666666613.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 90/625 episodes, total num timesteps 144000/1000000, FPS 1632.
+Average step reward is 0.10446874797344208.
+Some episodes done, average episode reward is 31.427499999999828.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 95/625 episodes, total num timesteps 152000/1000000, FPS 1637.
+Average step reward is 0.163425013422966.
+Some episodes done, average episode reward is 5.80413793103445.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 100/625 episodes, total num timesteps 160000/1000000, FPS 1641.
+Average step reward is -0.06516251713037491.
+Some episodes done, average episode reward is 7.070476190476132.
+
+Evaluation average episode reward is -3.502000000000001.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 105/625 episodes, total num timesteps 168000/1000000, FPS 1633.
+Average step reward is -0.019762525334954262.
+Some episodes done, average episode reward is 1.2755882352941028.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 110/625 episodes, total num timesteps 176000/1000000, FPS 1634.
+Average step reward is 0.08998125046491623.
+Some episodes done, average episode reward is 3.726304347826048.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 115/625 episodes, total num timesteps 184000/1000000, FPS 1635.
+Average step reward is -0.12451253831386566.
+Some episodes done, average episode reward is -3.600555555555569.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 120/625 episodes, total num timesteps 192000/1000000, FPS 1638.
+Average step reward is 0.10936875641345978.
+Some episodes done, average episode reward is 1.7648275862068794.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 125/625 episodes, total num timesteps 200000/1000000, FPS 1640.
+Average step reward is 0.1387687474489212.
+Some episodes done, average episode reward is 10.465555555555499.
+
+Evaluation average episode reward is -2.952000000000002.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 130/625 episodes, total num timesteps 208000/1000000, FPS 1633.
+Average step reward is -0.06695003062486649.
+Some episodes done, average episode reward is 9.778909090909027.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 135/625 episodes, total num timesteps 216000/1000000, FPS 1634.
+Average step reward is -0.06643752753734589.
+Some episodes done, average episode reward is -1.9825252525252632.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 140/625 episodes, total num timesteps 224000/1000000, FPS 1634.
+Average step reward is 0.16200624406337738.
+Some episodes done, average episode reward is 0.07257575757573446.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 145/625 episodes, total num timesteps 232000/1000000, FPS 1636.
+Average step reward is 0.07938124984502792.
+Some episodes done, average episode reward is 11.77178571428566.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 150/625 episodes, total num timesteps 240000/1000000, FPS 1636.
+Average step reward is -0.12732504308223724.
+Some episodes done, average episode reward is -1.7575000000000085.
+
+Evaluation average episode reward is -3.4040000000000035.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 155/625 episodes, total num timesteps 248000/1000000, FPS 1628.
+Average step reward is -0.017037520185112953.
+Some episodes done, average episode reward is -0.9815000000000177.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 160/625 episodes, total num timesteps 256000/1000000, FPS 1628.
+Average step reward is -0.07995003461837769.
+Some episodes done, average episode reward is 11.844576271186396.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 165/625 episodes, total num timesteps 264000/1000000, FPS 1631.
+Average step reward is 0.06029372662305832.
+Some episodes done, average episode reward is 11.822884615384575.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 170/625 episodes, total num timesteps 272000/1000000, FPS 1634.
+Average step reward is 0.1376499980688095.
+Some episodes done, average episode reward is -4.147352941176477.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 175/625 episodes, total num timesteps 280000/1000000, FPS 1639.
+Average step reward is 0.036806248128414154.
+Some episodes done, average episode reward is 23.378048780487727.
+
+Evaluation average episode reward is -3.8480000000000034.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 180/625 episodes, total num timesteps 288000/1000000, FPS 1634.
+Average step reward is 0.10261249542236328.
+Some episodes done, average episode reward is 9.556599999999948.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 185/625 episodes, total num timesteps 296000/1000000, FPS 1634.
+Average step reward is 0.14802499115467072.
+Some episodes done, average episode reward is 4.20208333333328.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 190/625 episodes, total num timesteps 304000/1000000, FPS 1637.
+Average step reward is -0.08983127772808075.
+Some episodes done, average episode reward is 2.051874999999965.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 195/625 episodes, total num timesteps 312000/1000000, FPS 1636.
+Average step reward is 0.003287488128989935.
+Some episodes done, average episode reward is 4.752597402597384.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 200/625 episodes, total num timesteps 320000/1000000, FPS 1635.
+Average step reward is -0.06480001658201218.
+Some episodes done, average episode reward is 3.665254237288099.
+
+Evaluation average episode reward is -2.986000000000001.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 205/625 episodes, total num timesteps 328000/1000000, FPS 1626.
+Average step reward is 0.10452499240636826.
+Some episodes done, average episode reward is -5.233333333333334.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 210/625 episodes, total num timesteps 336000/1000000, FPS 1626.
+Average step reward is -0.08995002508163452.
+Some episodes done, average episode reward is 3.339793814432968.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 215/625 episodes, total num timesteps 344000/1000000, FPS 1626.
+Average step reward is 0.12463125586509705.
+Some episodes done, average episode reward is -4.145526315789478.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 220/625 episodes, total num timesteps 352000/1000000, FPS 1625.
+Average step reward is -0.0542125329375267.
+Some episodes done, average episode reward is 8.808529411764654.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 225/625 episodes, total num timesteps 360000/1000000, FPS 1624.
+Average step reward is -0.0679187923669815.
+Some episodes done, average episode reward is -1.397500000000013.
+
+Evaluation average episode reward is 9.151999999999997.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 230/625 episodes, total num timesteps 368000/1000000, FPS 1610.
+Average step reward is -0.03941252827644348.
+Some episodes done, average episode reward is -2.3429213483146163.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 235/625 episodes, total num timesteps 376000/1000000, FPS 1611.
+Average step reward is 0.07358124107122421.
+Some episodes done, average episode reward is -0.42952380952384217.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 240/625 episodes, total num timesteps 384000/1000000, FPS 1613.
+Average step reward is 0.04651249572634697.
+Some episodes done, average episode reward is 6.924655172413734.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 245/625 episodes, total num timesteps 392000/1000000, FPS 1613.
+Average step reward is 0.11703749746084213.
+Some episodes done, average episode reward is 2.78450704225349.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 250/625 episodes, total num timesteps 400000/1000000, FPS 1613.
+Average step reward is 0.013799984008073807.
+Some episodes done, average episode reward is 35.291333333333235.
+
+Evaluation average episode reward is -4.7600000000000025.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 255/625 episodes, total num timesteps 408000/1000000, FPS 1608.
+Average step reward is 0.16775625944137573.
+Some episodes done, average episode reward is 2.644237288135578.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 260/625 episodes, total num timesteps 416000/1000000, FPS 1607.
+Average step reward is -0.09014378488063812.
+Some episodes done, average episode reward is 7.0153488372092845.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 265/625 episodes, total num timesteps 424000/1000000, FPS 1606.
+Average step reward is -0.08751878142356873.
+Some episodes done, average episode reward is -5.152820512820513.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 270/625 episodes, total num timesteps 432000/1000000, FPS 1605.
+Average step reward is -0.08476877957582474.
+Some episodes done, average episode reward is -5.0407438016528925.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 275/625 episodes, total num timesteps 440000/1000000, FPS 1604.
+Average step reward is -0.08371879905462265.
+Some episodes done, average episode reward is -1.6509195402299033.
+
+Evaluation average episode reward is -2.098.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 280/625 episodes, total num timesteps 448000/1000000, FPS 1598.
+Average step reward is -0.068200021982193.
+Some episodes done, average episode reward is 0.18134146341461188.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 285/625 episodes, total num timesteps 456000/1000000, FPS 1597.
+Average step reward is -0.10449378937482834.
+Some episodes done, average episode reward is 0.2507920792079137.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 290/625 episodes, total num timesteps 464000/1000000, FPS 1595.
+Average step reward is -0.06923753768205643.
+Some episodes done, average episode reward is -0.18059523809524425.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 295/625 episodes, total num timesteps 472000/1000000, FPS 1591.
+Average step reward is 0.08797499537467957.
+Some episodes done, average episode reward is -5.127830188679245.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 300/625 episodes, total num timesteps 480000/1000000, FPS 1590.
+Average step reward is -0.07168752700090408.
+Some episodes done, average episode reward is -1.4687619047619154.
+
+Evaluation average episode reward is -1.58.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 305/625 episodes, total num timesteps 488000/1000000, FPS 1585.
+Average step reward is 0.14893749356269836.
+Some episodes done, average episode reward is -3.0614035087719307.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 310/625 episodes, total num timesteps 496000/1000000, FPS 1584.
+Average step reward is -0.06699378043413162.
+Some episodes done, average episode reward is 11.746984126984094.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 315/625 episodes, total num timesteps 504000/1000000, FPS 1582.
+Average step reward is -0.07243753224611282.
+Some episodes done, average episode reward is -2.3606185567010383.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 320/625 episodes, total num timesteps 512000/1000000, FPS 1581.
+Average step reward is 0.13644999265670776.
+Some episodes done, average episode reward is -0.6833783783784011.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 325/625 episodes, total num timesteps 520000/1000000, FPS 1579.
+Average step reward is -0.06986252963542938.
+Some episodes done, average episode reward is -2.053716814159309.
+
+Evaluation average episode reward is 13.482.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 330/625 episodes, total num timesteps 528000/1000000, FPS 1573.
+Average step reward is -0.05941876024007797.
+Some episodes done, average episode reward is -2.7604201680672285.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 335/625 episodes, total num timesteps 536000/1000000, FPS 1572.
+Average step reward is -0.08066251873970032.
+Some episodes done, average episode reward is 0.6810891089108841.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 340/625 episodes, total num timesteps 544000/1000000, FPS 1570.
+Average step reward is -0.0859750285744667.
+Some episodes done, average episode reward is -4.817435897435896.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 345/625 episodes, total num timesteps 552000/1000000, FPS 1569.
+Average step reward is 0.11883749067783356.
+Some episodes done, average episode reward is -5.224324324324321.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 350/625 episodes, total num timesteps 560000/1000000, FPS 1567.
+Average step reward is -0.008875015191733837.
+Some episodes done, average episode reward is 2.5201249999999624.
+
+Evaluation average episode reward is -0.7879999999999964.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 355/625 episodes, total num timesteps 568000/1000000, FPS 1560.
+Average step reward is -0.06514378637075424.
+Some episodes done, average episode reward is 3.450519480519463.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 360/625 episodes, total num timesteps 576000/1000000, FPS 1559.
+Average step reward is 0.055631235241889954.
+Some episodes done, average episode reward is 6.027916666666635.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 365/625 episodes, total num timesteps 584000/1000000, FPS 1557.
+Average step reward is 0.16151875257492065.
+Some episodes done, average episode reward is 11.04019999999993.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 370/625 episodes, total num timesteps 592000/1000000, FPS 1554.
+Average step reward is 0.11951873451471329.
+Some episodes done, average episode reward is 7.407343749999952.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 375/625 episodes, total num timesteps 600000/1000000, FPS 1553.
+Average step reward is 0.07598749548196793.
+Some episodes done, average episode reward is 17.613559322033872.
+
+Evaluation average episode reward is 28.294000000000004.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 380/625 episodes, total num timesteps 608000/1000000, FPS 1540.
+Average step reward is -0.059550024569034576.
+Some episodes done, average episode reward is -3.474180327868856.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 385/625 episodes, total num timesteps 616000/1000000, FPS 1538.
+Average step reward is -0.06238126754760742.
+Some episodes done, average episode reward is -4.7711999999999986.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 390/625 episodes, total num timesteps 624000/1000000, FPS 1537.
+Average step reward is 0.16424375772476196.
+Some episodes done, average episode reward is -1.8241379310344905.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 395/625 episodes, total num timesteps 632000/1000000, FPS 1535.
+Average step reward is -0.105156309902668.
+Some episodes done, average episode reward is -1.167272727272744.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 400/625 episodes, total num timesteps 640000/1000000, FPS 1534.
+Average step reward is 0.1858374923467636.
+Some episodes done, average episode reward is 0.5137499999999882.
+
+Evaluation average episode reward is -3.438000000000001.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 405/625 episodes, total num timesteps 648000/1000000, FPS 1530.
+Average step reward is -0.02308126725256443.
+Some episodes done, average episode reward is 2.8667105263157726.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 410/625 episodes, total num timesteps 656000/1000000, FPS 1528.
+Average step reward is 0.16532498598098755.
+Some episodes done, average episode reward is 0.4616483516483431.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 415/625 episodes, total num timesteps 664000/1000000, FPS 1526.
+Average step reward is -0.06130628660321236.
+Some episodes done, average episode reward is 4.313195876288631.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 420/625 episodes, total num timesteps 672000/1000000, FPS 1524.
+Average step reward is 0.13913749158382416.
+Some episodes done, average episode reward is -1.975595238095234.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 425/625 episodes, total num timesteps 680000/1000000, FPS 1521.
+Average step reward is -0.0639437735080719.
+Some episodes done, average episode reward is 0.8715999999999853.
+
+Evaluation average episode reward is -1.439999999999996.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 430/625 episodes, total num timesteps 688000/1000000, FPS 1514.
+Average step reward is -0.06188752129673958.
+Some episodes done, average episode reward is -0.4782795698924898.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 435/625 episodes, total num timesteps 696000/1000000, FPS 1512.
+Average step reward is 0.1332874894142151.
+Some episodes done, average episode reward is 4.9947540983606205.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 440/625 episodes, total num timesteps 704000/1000000, FPS 1510.
+Average step reward is 0.05805624648928642.
+Some episodes done, average episode reward is 1.888906249999983.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 445/625 episodes, total num timesteps 712000/1000000, FPS 1509.
+Average step reward is 0.13206873834133148.
+Some episodes done, average episode reward is 9.39216666666662.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 450/625 episodes, total num timesteps 720000/1000000, FPS 1507.
+Average step reward is 0.15258750319480896.
+Some episodes done, average episode reward is 0.1873417721518869.
+
+Evaluation average episode reward is -2.6.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 455/625 episodes, total num timesteps 728000/1000000, FPS 1503.
+Average step reward is 0.03459373861551285.
+Some episodes done, average episode reward is 3.2996666666666354.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 460/625 episodes, total num timesteps 736000/1000000, FPS 1501.
+Average step reward is -0.08053126931190491.
+Some episodes done, average episode reward is -0.45520408163266124.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 465/625 episodes, total num timesteps 744000/1000000, FPS 1500.
+Average step reward is 0.1279124766588211.
+Some episodes done, average episode reward is -4.602596153846152.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 470/625 episodes, total num timesteps 752000/1000000, FPS 1498.
+Average step reward is 0.10591249167919159.
+Some episodes done, average episode reward is 16.955853658536515.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 475/625 episodes, total num timesteps 760000/1000000, FPS 1495.
+Average step reward is 0.13805623352527618.
+Some episodes done, average episode reward is -0.42025316455698203.
+
+Evaluation average episode reward is 15.072000000000003.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 480/625 episodes, total num timesteps 768000/1000000, FPS 1488.
+Average step reward is 0.1445624977350235.
+Some episodes done, average episode reward is -1.1365168539325985.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 485/625 episodes, total num timesteps 776000/1000000, FPS 1486.
+Average step reward is 0.11134999245405197.
+Some episodes done, average episode reward is 4.507213114754056.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 490/625 episodes, total num timesteps 784000/1000000, FPS 1484.
+Average step reward is 0.16116249561309814.
+Some episodes done, average episode reward is 0.2503703703703639.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 495/625 episodes, total num timesteps 792000/1000000, FPS 1483.
+Average step reward is 0.016374988481402397.
+Some episodes done, average episode reward is 1.954249999999967.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 500/625 episodes, total num timesteps 800000/1000000, FPS 1481.
+Average step reward is 0.14504998922348022.
+Some episodes done, average episode reward is -4.566454545454545.
+
+Evaluation average episode reward is -0.599999999999999.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 505/625 episodes, total num timesteps 808000/1000000, FPS 1476.
+Average step reward is 0.1987062394618988.
+Some episodes done, average episode reward is 9.401206896551688.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 510/625 episodes, total num timesteps 816000/1000000, FPS 1474.
+Average step reward is -0.06643752753734589.
+Some episodes done, average episode reward is 3.1813829787233976.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 515/625 episodes, total num timesteps 824000/1000000, FPS 1473.
+Average step reward is 0.007118730340152979.
+Some episodes done, average episode reward is -3.2800000000000074.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 520/625 episodes, total num timesteps 832000/1000000, FPS 1471.
+Average step reward is -0.0744437500834465.
+Some episodes done, average episode reward is -0.860735294117664.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 525/625 episodes, total num timesteps 840000/1000000, FPS 1470.
+Average step reward is 0.0122374864295125.
+Some episodes done, average episode reward is 3.569090909090874.
+
+Evaluation average episode reward is 14.91.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 530/625 episodes, total num timesteps 848000/1000000, FPS 1464.
+Average step reward is -0.04103752598166466.
+Some episodes done, average episode reward is -2.3088505747126558.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 535/625 episodes, total num timesteps 856000/1000000, FPS 1463.
+Average step reward is 0.18533748388290405.
+Some episodes done, average episode reward is 1.1331521739130295.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 540/625 episodes, total num timesteps 864000/1000000, FPS 1461.
+Average step reward is 0.12233125418424606.
+Some episodes done, average episode reward is 10.710447761194002.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 545/625 episodes, total num timesteps 872000/1000000, FPS 1460.
+Average step reward is 0.05604997277259827.
+Some episodes done, average episode reward is 6.988243243243213.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 550/625 episodes, total num timesteps 880000/1000000, FPS 1458.
+Average step reward is 0.010843727737665176.
+Some episodes done, average episode reward is -0.6414814814814999.
+
+Evaluation average episode reward is 7.405999999999999.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 555/625 episodes, total num timesteps 888000/1000000, FPS 1453.
+Average step reward is 0.0410437285900116.
+Some episodes done, average episode reward is 7.376567164179081.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 560/625 episodes, total num timesteps 896000/1000000, FPS 1452.
+Average step reward is 0.11055000126361847.
+Some episodes done, average episode reward is -4.808712871287127.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 565/625 episodes, total num timesteps 904000/1000000, FPS 1450.
+Average step reward is -0.009268779307603836.
+Some episodes done, average episode reward is 7.417534246575292.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 570/625 episodes, total num timesteps 912000/1000000, FPS 1449.
+Average step reward is 0.03836248815059662.
+Some episodes done, average episode reward is 30.216451612903132.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 575/625 episodes, total num timesteps 920000/1000000, FPS 1447.
+Average step reward is 0.09584999084472656.
+Some episodes done, average episode reward is 2.4587323943661636.
+
+Evaluation average episode reward is 3.1840000000000024.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 580/625 episodes, total num timesteps 928000/1000000, FPS 1441.
+Average step reward is 0.1296124905347824.
+Some episodes done, average episode reward is 1.002903225806442.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 585/625 episodes, total num timesteps 936000/1000000, FPS 1439.
+Average step reward is -0.0698375254869461.
+Some episodes done, average episode reward is 4.691749999999969.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 590/625 episodes, total num timesteps 944000/1000000, FPS 1438.
+Average step reward is -0.053875043988227844.
+Some episodes done, average episode reward is -0.25645833333334556.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 595/625 episodes, total num timesteps 952000/1000000, FPS 1437.
+Average step reward is 0.05631249025464058.
+Some episodes done, average episode reward is 4.1928358208954934.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 600/625 episodes, total num timesteps 960000/1000000, FPS 1435.
+Average step reward is 0.1641562432050705.
+Some episodes done, average episode reward is 5.456578947368415.
+
+Evaluation average episode reward is -1.7999999999999994.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 605/625 episodes, total num timesteps 968000/1000000, FPS 1432.
+Average step reward is 0.04688124731183052.
+Some episodes done, average episode reward is 0.690659340659333.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 610/625 episodes, total num timesteps 976000/1000000, FPS 1431.
+Average step reward is 0.15242499113082886.
+Some episodes done, average episode reward is 8.756666666666629.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 615/625 episodes, total num timesteps 984000/1000000, FPS 1430.
+Average step reward is -0.059806279838085175.
+Some episodes done, average episode reward is 3.24823529411761.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 620/625 episodes, total num timesteps 992000/1000000, FPS 1429.
+Average step reward is -0.0664125382900238.
+Some episodes done, average episode reward is 6.826166666666621.
+
+Env st1v1 Task uav_st1v1 Algo happo Exp happo_st1v1_1M_test updates 625/625 episodes, total num timesteps 1000000/1000000, FPS 1427.
+Average step reward is -0.10439378768205643.
+Some episodes done, average episode reward is -1.4068686868686995.
+
+Evaluation average episode reward is -3.062.
+

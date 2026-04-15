@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTacView.a  CMakeFiles/TacView.dir/src/TacView/TacViewDefine.cpp.o CMakeFiles/TacView.dir/src/TacView/TacViewFile_T.cpp.o CMakeFiles/TacView.dir/src/TacView/TacViewOutput.cpp.o
+/usr/bin/ranlib libTacView.a

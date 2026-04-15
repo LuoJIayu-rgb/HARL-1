@@ -1,6 +1,9 @@
 """
 Modified from OpenAI Baselines code to work with multi-agent envs
 """
+import os
+import time
+import traceback
 import numpy as np
 import torch
 from multiprocessing import Process, Pipe
@@ -165,56 +168,83 @@ class ShareVecEnv(ABC):
 
 def shareworker(remote, parent_remote, env_fn_wrapper):
     parent_remote.close()
-    env = env_fn_wrapper.x()
-    while True:
-        cmd, data = remote.recv()
-        if cmd == "step":
-            ob, s_ob, reward, done, info, available_actions = env.step(data)
-            if "bool" in done.__class__.__name__:  # done is a bool
-                if (
-                    done
-                ):  # if done, save the original obs, state, and available actions in info, and then reset
-                    info[0]["original_obs"] = copy.deepcopy(ob)
-                    info[0]["original_state"] = copy.deepcopy(s_ob)
-                    info[0]["original_avail_actions"] = copy.deepcopy(available_actions)
-                    ob, s_ob, available_actions = env.reset()
-            else:
-                if np.all(
-                    done
-                ):  # if done, save the original obs, state, and available actions in info, and then reset
-                    info[0]["original_obs"] = copy.deepcopy(ob)
-                    info[0]["original_state"] = copy.deepcopy(s_ob)
-                    info[0]["original_avail_actions"] = copy.deepcopy(available_actions)
-                    ob, s_ob, available_actions = env.reset()
+    env = None
+    try:
+        env = env_fn_wrapper.x()
+        while True:
+            cmd, data = remote.recv()
+            if cmd == "step":
+                ob, s_ob, reward, done, info, available_actions = env.step(data)
+                if "bool" in done.__class__.__name__:  # done is a bool
+                    if (
+                        done
+                    ):  # if done, save the original obs, state, and available actions in info, and then reset
+                        info[0]["original_obs"] = copy.deepcopy(ob)
+                        info[0]["original_state"] = copy.deepcopy(s_ob)
+                        info[0]["original_avail_actions"] = copy.deepcopy(
+                            available_actions
+                        )
+                        ob, s_ob, available_actions = env.reset()
+                else:
+                    if np.all(
+                        done
+                    ):  # if done, save the original obs, state, and available actions in info, and then reset
+                        info[0]["original_obs"] = copy.deepcopy(ob)
+                        info[0]["original_state"] = copy.deepcopy(s_ob)
+                        info[0]["original_avail_actions"] = copy.deepcopy(
+                            available_actions
+                        )
+                        ob, s_ob, available_actions = env.reset()
 
-            remote.send((ob, s_ob, reward, done, info, available_actions))
-        elif cmd == "reset":
-            ob, s_ob, available_actions = env.reset()
-            remote.send((ob, s_ob, available_actions))
-        elif cmd == "reset_task":
-            ob = env.reset_task()
-            remote.send(ob)
-        elif cmd == "render":
-            if data == "rgb_array":
-                fr = env.render(mode=data)
-                remote.send(fr)
-            elif data == "human":
-                env.render(mode=data)
-        elif cmd == "close":
-            env.close()
+                remote.send((ob, s_ob, reward, done, info, available_actions))
+            elif cmd == "reset":
+                ob, s_ob, available_actions = env.reset()
+                remote.send((ob, s_ob, available_actions))
+            elif cmd == "reset_task":
+                ob = env.reset_task()
+                remote.send(ob)
+            elif cmd == "render":
+                if data == "rgb_array":
+                    fr = env.render(mode=data)
+                    remote.send(fr)
+                elif data == "human":
+                    env.render(mode=data)
+            elif cmd == "close":
+                break
+            elif cmd == "get_spaces":
+                remote.send(
+                    (
+                        env.observation_space,
+                        env.share_observation_space,
+                        env.action_space,
+                    )
+                )
+            elif cmd == "render_vulnerability":
+                fr = env.render_vulnerability(data)
+                remote.send((fr))
+            elif cmd == "get_num_agents":
+                remote.send((env.n_agents))
+            else:
+                raise NotImplementedError
+    except EOFError:
+        # Parent process closed the pipe.
+        pass
+    except Exception as exc:
+        # Bubble worker exceptions to the parent so it can fail fast instead of hanging.
+        try:
+            remote.send(("__worker_error__", repr(exc), traceback.format_exc()))
+        except Exception:
+            pass
+    finally:
+        try:
+            if env is not None:
+                env.close()
+        except Exception:
+            pass
+        try:
             remote.close()
-            break
-        elif cmd == "get_spaces":
-            remote.send(
-                (env.observation_space, env.share_observation_space, env.action_space)
-            )
-        elif cmd == "render_vulnerability":
-            fr = env.render_vulnerability(data)
-            remote.send((fr))
-        elif cmd == "get_num_agents":
-            remote.send((env.n_agents))
-        else:
-            raise NotImplementedError
+        except Exception:
+            pass
 
 
 class ShareSubprocVecEnv(ShareVecEnv):
@@ -224,6 +254,11 @@ class ShareSubprocVecEnv(ShareVecEnv):
         """
         self.waiting = False
         self.closed = False
+        timeout_raw = os.getenv("HARL_SUBPROC_RECV_TIMEOUT_S", "180")
+        try:
+            self.recv_timeout_s = max(0.0, float(timeout_raw))
+        except ValueError:
+            self.recv_timeout_s = 180.0
         nenvs = len(env_fns)
         self.remotes, self.work_remotes = zip(*[Pipe() for _ in range(nenvs)])
         self.ps = [
@@ -252,46 +287,126 @@ class ShareSubprocVecEnv(ShareVecEnv):
             self, len(env_fns), observation_space, share_observation_space, action_space
         )
 
+    def _recv_all(self, op_name):
+        """Receive one payload from each worker with a global timeout."""
+        results = []
+        start_time = time.monotonic()
+        for worker_id, remote in enumerate(self.remotes):
+            if not self.ps[worker_id].is_alive() and not remote.poll(0):
+                dead_workers = [
+                    idx for idx, proc in enumerate(self.ps) if not proc.is_alive()
+                ]
+                dead_exitcodes = {idx: self.ps[idx].exitcode for idx in dead_workers}
+                raise RuntimeError(
+                    f"{op_name} detected dead worker {worker_id} before recv; "
+                    f"dead_workers={dead_workers}; exitcodes={dead_exitcodes}"
+                )
+
+            if self.recv_timeout_s > 0:
+                elapsed = time.monotonic() - start_time
+                remaining = self.recv_timeout_s - elapsed
+                if remaining <= 0 or not remote.poll(remaining):
+                    dead_workers = [
+                        idx for idx, proc in enumerate(self.ps) if not proc.is_alive()
+                    ]
+                    dead_exitcodes = {
+                        idx: self.ps[idx].exitcode for idx in dead_workers
+                    }
+                    raise TimeoutError(
+                        f"{op_name} timed out waiting for worker {worker_id}; "
+                        f"dead_workers={dead_workers}; "
+                        f"exitcodes={dead_exitcodes}; "
+                        "tune HARL_SUBPROC_RECV_TIMEOUT_S if needed"
+                    )
+            try:
+                payload = remote.recv()
+            except EOFError as exc:
+                dead_workers = [
+                    idx for idx, proc in enumerate(self.ps) if not proc.is_alive()
+                ]
+                dead_exitcodes = {idx: self.ps[idx].exitcode for idx in dead_workers}
+                raise RuntimeError(
+                    f"{op_name} received EOF from worker {worker_id}; "
+                    f"dead_workers={dead_workers}; "
+                    f"exitcodes={dead_exitcodes}"
+                ) from exc
+            except OSError as exc:
+                dead_workers = [
+                    idx for idx, proc in enumerate(self.ps) if not proc.is_alive()
+                ]
+                dead_exitcodes = {idx: self.ps[idx].exitcode for idx in dead_workers}
+                raise RuntimeError(
+                    f"{op_name} failed while reading worker {worker_id}; "
+                    f"dead_workers={dead_workers}; "
+                    f"exitcodes={dead_exitcodes}; error={exc}"
+                ) from exc
+
+            if (
+                isinstance(payload, tuple)
+                and len(payload) == 3
+                and payload[0] == "__worker_error__"
+            ):
+                _, err_repr, err_trace = payload
+                raise RuntimeError(
+                    f"{op_name} worker {worker_id} raised {err_repr}\n{err_trace}"
+                )
+
+            results.append(payload)
+        return results
+
     def step_async(self, actions):
         for remote, action in zip(self.remotes, actions):
             remote.send(("step", action))
         self.waiting = True
 
     def step_wait(self):
-        results = [remote.recv() for remote in self.remotes]
-        self.waiting = False
-        obs, share_obs, rews, dones, infos, available_actions = zip(*results)
-        return (
-            np.stack(obs),
-            np.stack(share_obs),
-            np.stack(rews),
-            np.stack(dones),
-            infos,
-            np.stack(available_actions),
-        )
+        try:
+            results = self._recv_all("step_wait")
+            obs, share_obs, rews, dones, infos, available_actions = zip(*results)
+            return (
+                np.stack(obs),
+                np.stack(share_obs),
+                np.stack(rews),
+                np.stack(dones),
+                infos,
+                np.stack(available_actions),
+            )
+        finally:
+            self.waiting = False
 
     def reset(self):
         for remote in self.remotes:
             remote.send(("reset", None))
-        results = [remote.recv() for remote in self.remotes]
+        results = self._recv_all("reset")
         obs, share_obs, available_actions = zip(*results)
         return np.stack(obs), np.stack(share_obs), np.stack(available_actions)
 
     def reset_task(self):
         for remote in self.remotes:
             remote.send(("reset_task", None))
-        return np.stack([remote.recv() for remote in self.remotes])
+        return np.stack(self._recv_all("reset_task"))
 
     def close(self):
         if self.closed:
             return
         if self.waiting:
             for remote in self.remotes:
-                remote.recv()
+                try:
+                    if remote.poll(0.2):
+                        remote.recv()
+                except Exception:
+                    pass
         for remote in self.remotes:
-            remote.send(("close", None))
+            try:
+                remote.send(("close", None))
+            except Exception:
+                pass
         for p in self.ps:
-            p.join()
+            if p.is_alive():
+                p.join(timeout=1.0)
+            if p.is_alive():
+                p.terminate()
+                p.join(timeout=1.0)
         self.closed = True
 
 

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\HARL - 副本\state-transition 6v6\build_pybind\CMakeFiles\cf1dd18f377819afe7e9ef3b4b5e26bf\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{70395C3E-1C44-366C-B517-34C1F6E185F5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
